@@ -6,9 +6,9 @@
 &nbsp;
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=kapitanwolfi.kapitanwolfi&left_color=1a1a1a&right_color=555&left_text=visitors)
 
-**My Projects** 😸
+**Best company on earth** 😸
 
-[fanth.pl](https://fanth.pl) · [raidvm.com](https://raidvm.com) · [motionverse.eu](https://motionverse.eu)
+[Fanth Group](https://group.fanth.pl)
 
 <img src="https://raw.githubusercontent.com/wolfiwaifu/wolfiwaifu/3a09a00445db4952b5eddb4d39b52e3d1aa562ef/snejk.svg" />
 
